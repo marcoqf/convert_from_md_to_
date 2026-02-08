@@ -1,0 +1,6 @@
+﻿
+
+https://www.nuget.org/packages/Pandoc/
+
+
+https://github.com/SimonCropp/PandocNet
